@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "apps",
+    "agents",
+    "bak",
+    "node_modules",
+    "test",
+    "dist",
+    "example/vendor",
+    "**/*spec.ts"
+  ]
+}
